@@ -25,7 +25,7 @@ workflows:
 
     environment:
       flutter: 3.44.5
-      xcode: latest
+      xcode: 26.5
 
     scripts:
       - name: Get Flutter dependencies
